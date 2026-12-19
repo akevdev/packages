@@ -1,0 +1,36 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Architectures: amd64 arm64
+Codename: stable
+Components: main
+Date: Sat, 19 Dec 2026 14:32:45 +0000
+Label: Akev
+Origin: Akev
+Suite: stable
+SHA256:
+ b7a679a244606e2963f79420d72e0d691bb708c0c71f9992dfd3b3607de6b3a7             2025 main/binary-amd64/Packages
+ f4a85be1305f1c388df3a874334b9de23cca9d8386f438902ee36bcbe352164c              709 main/binary-amd64/Packages.gz
+ c06ea1615cb8572556e1f3102bf8ef0ffc7707be39bf605d908af76001b2a652             2025 main/binary-arm64/Packages
+ 151a878d17dc98f2349d14675dc8003c307ccb1c6cd9672a2a02dd233dfd6d28              711 main/binary-arm64/Packages.gz
+SHA512:
+ 8f9198f2aea4c324f964b8b569a6e33696fcba282f36fd20c22a913f7083bd9aaf7ee45fd4a38b90ae2961ed3ed3b6e86f049298d4c07e1e838ef492f5df99c7             2025 main/binary-amd64/Packages
+ 6975d25443e1867ff60e39d6e9e2f63158e0a4dbb01372daca8711fc6edca724d7a67578d0166043a665934fd2653827bdac21f4eef389df0147e039665c5f9f              709 main/binary-amd64/Packages.gz
+ df9832fe99cad5c65f55aa7ab971a9e9b6c32a7eed6b7462705c8429e21ee643861d2ddd94b218ba21083cd783bd99d149c5d513a77c73f8b0fdde71cfd72d7d             2025 main/binary-arm64/Packages
+ 9a98eb4f37584dd459089e8a15df786169e60d7cf86a69f705f4a5a8c8a3255440854ba5f860e4c41bbba1c1bdb5b691d91dfa9dbc61e40b153bcc147f38da02              711 main/binary-arm64/Packages.gz
+-----BEGIN PGP SIGNATURE-----
+
+iQIzBAEBCgAdFiEEWfQ4MrBH9FQ4G19mC7e0ueH51GMFAmsmlY4ACgkQC7e0ueH5
+1GOdRhAAlBJnpIga+WpyrDv3iCPbf+QzOwdscVwjHTsaLbJcIujZ8VDB7HA3UcZ1
+XDWaF9hamPuaG8M57bUM5RnFkrUijsFMut2vTpOqYpW2a8SlKvZqou8T3pzfR33K
+uqLCJaUnMZIazfuDXC5QVSOVb8TXNuW/EaDDl15YeUAaDNIfHkZ9oxDvQy95CaAF
+9JcBlzIF6EgnIZjXsNS3FAVbkhW0AT6d0jXzt3HRX0jFffxWmcHZ5btvd5Hqgc+n
+Zdyr9750G6y/gbDRBI5Oj0TBeIgtDSeZTd7eOvKfSwsuy/qt8hnJb4gH9qQxKWCh
+YzloZOtIdXsCzrUY4sk5sY4W/SHILh+bHp51sXE8c7kkRtBzyFMSH3+hsM8iyOCa
+tRs7fDPwf4EQt+uS/vIbg3wcj7R533EqZ4nNcKFXNxqJlAhPZaCkiSiEslkZKjPf
+w2xf/Rt709EsXTWyWc6Tsawa5BbzlBNRrszxYRPS3fGX7+FHrY3Q+NZZYHgjtWgu
+nPNihVuG2xnc9jkJHHNhyBkU4AGyuN+kEwPBLjPLWvNLIiUdS76+OuHEGfBTnodY
+hr9tCL4H1nvu3W2b7ggM4RasTVGq6XdjCcrwOCfqK/N+0bN5/0zS7ntR1OzkDwAN
+Jr+EeV1IpYbfdNkKiYvTx0PEqlZ9PX6F7AyaDdYgqqkI22j0rqc=
+=XUaf
+-----END PGP SIGNATURE-----

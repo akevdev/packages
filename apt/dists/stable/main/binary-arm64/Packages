@@ -1,0 +1,45 @@
+Package: akev
+Version: 0.1.2
+Architecture: arm64
+Maintainer: akev
+Installed-Size: 41142
+Depends: libwebkit2gtk-4.1-0, libgtk-3-0, libayatana-appindicator3-1, libwebkit2gtk-4.1-0, libgtk-3-0
+Filename: pool/main/Akev_0.1.2_arm64.deb
+Size: 20066018
+MD5sum: 370d705817b487bc82514823edc41f1d
+SHA1: e9d28092b097157073b4595b93a61e92e3af718f
+SHA256: c8fdd246017ccfb0a032e57811527df7b3055c0570e8994b590f2c4c2534ca55
+Priority: optional
+Description: Intercept, inspect, mock and debug HTTP(S) traffic
+ Akev is a fast, lightweight HTTP(S) debugging proxy: intercept browsers, apps, terminals, Android devices and containers; inspect every request; mock, rewrite and breakpoint traffic.
+
+Package: akev
+Version: 0.1.3
+Architecture: arm64
+Maintainer: akev
+Installed-Size: 41382
+Depends: libwebkit2gtk-4.1-0, libgtk-3-0, libayatana-appindicator3-1, libwebkit2gtk-4.1-0, libgtk-3-0
+Filename: pool/main/Akev_0.1.3_arm64.deb
+Size: 20184370
+MD5sum: 29d321296728a197ac92e82bf94fc474
+SHA1: bfee47416a85f971d15fa1b76931a993800683dd
+SHA256: 52d56ea94560cba3c4a5e5db7bec40600b687db64347938f326e3f1c0d501bb6
+Priority: optional
+Description: Intercept, inspect, mock and debug HTTP(S) traffic
+ Akev is a fast, lightweight HTTP(S) debugging proxy: intercept browsers, apps, terminals, Android devices and containers; inspect every request; mock, rewrite and breakpoint traffic.
+
+Package: akev
+Version: 0.1.4
+Architecture: arm64
+Maintainer: akev
+Installed-Size: 41426
+Depends: libwebkit2gtk-4.1-0, libgtk-3-0, libayatana-appindicator3-1, libwebkit2gtk-4.1-0, libgtk-3-0
+Filename: pool/main/Akev_0.1.4_arm64.deb
+Size: 20196224
+MD5sum: aedd0d2ef7ccd259dd36d28f4d75a358
+SHA1: f502c817db0c1b956647dabd321c82e8616bb894
+SHA256: 5d45196654ab190e518f01b4e59bf58aae1edeca50f2d2a5f02881175786f023
+Priority: optional
+Description: Intercept, inspect, mock and debug HTTP(S) traffic
+ Akev is a fast, lightweight HTTP(S) debugging proxy: intercept browsers, apps, terminals, Android devices and containers; inspect every request; mock, rewrite and breakpoint traffic.
+
